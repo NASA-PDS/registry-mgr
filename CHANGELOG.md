@@ -1,5 +1,13 @@
 # Changelog
 
+## [«unknown»](https://github.com/NASA-PDS/registry-mgr/tree/«unknown») (2026-12-09)
+
+[Full Changelog](https://github.com/NASA-PDS/registry-mgr/compare/v6.1.3...«unknown»)
+
+**Other closed issues:**
+
+- Upgrade to OpenJDK 21, Java 17 is EOL [\#196](https://github.com/NASA-PDS/registry-mgr/issues/196)
+
 ## [v6.1.3](https://github.com/NASA-PDS/registry-mgr/tree/v6.1.3) (2026-07-15)
 
 [Full Changelog](https://github.com/NASA-PDS/registry-mgr/compare/v6.1.2...v6.1.3)
